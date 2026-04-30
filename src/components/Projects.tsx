@@ -5,6 +5,7 @@ import { ExternalLink, ArrowUpRight } from 'lucide-react';
 import transcriptorImg from '@/assets/project-transcriptor.png';
 import footballhdImg from '@/assets/project-footballhd.png';
 import directorysubmitImg from '@/assets/project-directorysubmit.png';
+import solarleadgenImg from '@/assets/project-solarleadgen.png';
 
 interface Project {
   id: number;
@@ -42,6 +43,46 @@ const projects: Project[] = [
     link: "https://aiutility.shop",
     techStack: ["React", "Next.js", "Supabase", "Clerk"],
     image: directorysubmitImg,
+  },
+  {
+    id: 4,
+    name: "Bulk Lead Qualifier",
+    description: "An n8n automation workflow that automatically evaluates and scores incoming leads from multiple channels based on predefined criteria, reducing manual review time.",
+    link: "#",
+    techStack: ["n8n", "OpenAI", "Webhooks"],
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    id: 5,
+    name: "Solar Company Lead Gen",
+    description: "A tailored lead generation workflow for a US solar company that captures prospects, verifies data, and synchronizes with the sales CRM in real-time.",
+    link: "#",
+    techStack: ["n8n", "CRM API", "Twilio"],
+    image: solarleadgenImg,
+  },
+  {
+    id: 6,
+    name: "LinkedIn Post Generator",
+    description: "An automated system that curates industry news, generates engaging LinkedIn posts using AI, and schedules them for optimal posting times.",
+    link: "#",
+    techStack: ["n8n", "LinkedIn API", "ChatGPT"],
+    image: "https://images.unsplash.com/photo-1611926653458-09294b3142bf?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    id: 7,
+    name: "CRM Data Enrichment",
+    description: "A pipeline that automatically enriches new CRM contacts with company details, social profiles, and industry data scraped from public sources.",
+    link: "#",
+    techStack: ["n8n", "Clearbit", "API"],
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80",
+  },
+  {
+    id: 8,
+    name: "AI Customer Onboarding",
+    description: "An intelligent onboarding sequence that sends personalized welcome emails and resources based on user behavior and initial sign-up responses.",
+    link: "#",
+    techStack: ["n8n", "SendGrid", "AI"],
+    image: "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80",
   },
 ];
 

@@ -10,6 +10,7 @@ const skills = [
   { name: "Supabase", icon: "🗄️" },
   { name: "Convex", icon: "🔷" },
   { name: "Clerk", icon: "🔐" },
+  { name: "n8n", icon: "⚙️" },
   { name: "Vercel", icon: "▲" },
   { name: "Netlify", icon: "🌐" },
   { name: "Render", icon: "🚀" },
@@ -24,8 +25,8 @@ const highlights = [
   },
   {
     icon: Zap,
-    title: "Modern Technologies",
-    description: "Using cutting-edge tools and frameworks for optimal performance",
+    title: "Workflow Automation",
+    description: "Automating business processes and tasks with n8n",
   },
   {
     icon: Globe,
@@ -96,18 +97,15 @@ const About = () => {
           >
             <div className="glass-card p-8 space-y-6">
               <p className="text-lg text-foreground/90 leading-relaxed">
-                I'm a passionate <span className="text-primary font-semibold">Full Stack Developer</span> currently 
-                in my third semester of Computer Science. I love building scalable web apps and learning 
-                new technologies.
+                I'm a passionate <span className="text-primary font-semibold">Full Stack Developer & Automation Expert</span> currently 
+                in my third semester of Computer Science. I love building scalable web apps and streamlining processes with intelligent workflows.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                My journey in web development has led me to work with technologies like React, Next.js, 
-                Node.js, FastAPI, Supabase, Convex, and Clerk. I believe in writing clean, efficient code 
-                and creating products that simplify complex processes and deliver real value to users.
+                I have over a year of experience with <span className="text-primary font-medium">n8n</span>, where I've built powerful automations including a bulk lead qualifier, a lead generation workflow for a US solar company, a LinkedIn post generator, an automated CRM data enrichment pipeline, and an AI-powered customer onboarding sequence.
               </p>
               <p className="text-muted-foreground leading-relaxed">
-                When I'm not coding, you can find me exploring new technologies, contributing to open-source 
-                projects, or working on side projects that solve real-world problems.
+                My journey in web development has also led me to work with modern technologies like React, Next.js, 
+                Node.js, and FastAPI. I believe in writing clean code and creating products that deliver real value to users.
               </p>
             </div>
 

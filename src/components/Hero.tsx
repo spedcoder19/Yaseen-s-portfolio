@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useEffect, useState } from 'react';
 import { Linkedin, Instagram, ArrowDown } from 'lucide-react';
-const subtitles = ["Full Stack Developer", "CS Student", "React Enthusiast", "Problem Solver"];
+const subtitles = ["Full Stack Developer", "n8n Automation Expert", "CS Student", "React Enthusiast", "Problem Solver"];
 const Hero = () => {
   const [currentSubtitle, setCurrentSubtitle] = useState(0);
   const [displayText, setDisplayText] = useState("");
@@ -127,8 +127,8 @@ const Hero = () => {
           delay: 0.7,
           duration: 0.8
         }} className="max-w-2xl mx-auto text-lg text-muted-foreground/80 leading-relaxed">
-            I build interactive, modern web applications using React, Next.js, Node.js, 
-            FastAPI, and more. I enjoy turning ideas into scalable web products that solve real problems.
+            I build interactive, modern web applications and design powerful automated workflows using n8n. 
+            I enjoy turning ideas into scalable products and automations that save time and solve real problems.
           </motion.p>
 
           {/* Social Links */}
